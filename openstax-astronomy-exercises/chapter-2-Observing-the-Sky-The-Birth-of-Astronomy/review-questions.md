@@ -4,12 +4,12 @@
 
 **1. From where on Earth could you observe all of the stars during the course of a year? What fraction of the
 sky can be seen from the North Pole?** \
-Answer \
+Answer->
 - As Earth rotates and revolves around the Sun, an observer at the equator can, over the course of a year, observe stars from both the Northern and Southern Celestial Hemispheres.
 - One-half (1/2) of the entire sky, or 50% as the only the Northern Celestial Hemisphere is observable and celestial equator lies along the Horizon.
 
 **2. Give four ways to demonstrate that Earth is spherical.**\
-Answer-> \
+Answer-> 
 - **Ships disappearing over the horizon**: When a ship sails away, its hull disappears first, followed by its mast. This happens because the Earth's curved surface gradually hides the ship.\
 - **Earth's circular shadow during a lunar eclipse**: During a lunar eclipse, Earth casts a consistently circular shadow on the Moon. This is evidence that Earth is spherical.\
 - **Different stars visible at different latitudes**: As you travel north or south, the stars visible in the night sky change. For example, Polaris appears higher in the sky as you travel north and lower as you travel south.\
@@ -127,14 +127,21 @@ Answer->
 Answer->\
 Hipparchus discovered precession by carefully measuring star positions and comparing them with much older observations. He found that the sky's pole had shifted.
 
-**18. Why did Ptolemy have to introduce multiple circles of motion for the planets instead of a single, simple
-circle to represent the planet’s motion around the Earth?**
+**18. Why did Ptolemy have to introduce multiple circles of motion for the planets instead of a single, simple circle to represent the planet’s motion around the Earth?**
+Answer-> \
+- A planet moving on a single circle around Earth would always move steadily in one direction across the sky. Real planets sometimes appear to stop, move backward (retrograde motion), and then move forward again. 
+- They also change in brightness, which suggests their distance from Earth changes. To reproduce this, Ptolemy put each planet on a small circle (an epicycle) whose center moved along a larger circle (a deferent) around Earth.
 
+**19. Why did Copernicus want to develop a completely new system for predicting planetary positions? Provide two reasons.**
+Answer ->
+- Ptolemy's system no longer predicted planetary positions well. By Copernicus's time, the old Ptolemaic system "needed significant adjustments to predict the positions of the planets correctly." Copernicus therefore wanted to build an improved theory for calculating where the planets would be.
+- Ptolemy's system was clumsy and lacked elegance. Copernicus pointed out that the Ptolemaic cosmology was "clumsy and lacking the beauty and symmetry" of his own Sun-centered model. In the heliocentric model, retrograde motion could be explained without epicycles, and the scale of the solar system could be worked out roughly.
 
-19. Why did Copernicus want to develop a completely new system for predicting planetary positions? Provide
-two reasons.
-20. What two factors made it difficult, at first, for astronomers to choose between the Copernican heliocentric
-model and the Ptolemaic geocentric model?
+**20. What two factors made it difficult, at first, for astronomers to choose between the Copernican heliocentric model and the Ptolemaic geocentric model?**\
+Answer->
+- Both models fit the observations about equally well. Copernicus could not prove that Earth goes around the Sun. With some adjustments, Ptolemy's system could also account for the planets' motions in the sky.
+- There was no tradition of testing ideas by observation or experiment. The prevailing view, going back to the Greeks and defended by the Church, held that the path to truth was pure thought combined with divine revelation. Evidence from the senses was treated as suspect. As a result, few people tried to test which model was correct. A decisive test, the phases of Venus, needed a telescope, which did not exist yet.
 
 **21. What phases would Venus show if the geocentric model were correct?**\
-Answer-> If the geocentric model were correct, Venus would exhibit only new and crescent phases because it would always remain between Earth and the Sun. It would never display gibbous or full phases.
+Answer->\
+If the geocentric model were correct, Venus would exhibit only new and crescent phases because it would always remain between Earth and the Sun. It would never display gibbous or full phases.

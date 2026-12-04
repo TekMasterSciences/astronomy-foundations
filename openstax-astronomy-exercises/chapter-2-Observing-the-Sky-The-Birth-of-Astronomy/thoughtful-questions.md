@@ -5,17 +5,17 @@
 22. Describe a practical way to determine in which constellation the Sun is found at any time of the year.
 23. What is a constellation as astronomers define it today? What does it mean when an astronomer says, “I
 saw a comet in Orion last night”?
-24. Draw a picture that explains why Venus goes through phases the way the Moon does, according to the
-heliocentric cosmology. Does Jupiter also go through phases as seen from Earth? Why?
-25. Show with a simple diagram how the lower parts of a ship disappear first as it sails away from you on a
-spherical Earth. Use the same diagram to show why lookouts on old sailing ships could see farther from
-the masthead than from the deck. Would there be any advantage to posting lookouts on the mast if Earth
-were flat? (Note that these nautical arguments for a spherical Earth were quite familiar to Columbus and
-other mariners of his time.)
+24. Draw a picture that explains why Venus goes through phases the way the Moon does, according to the heliocentric cosmology. Does Jupiter also go through phases as seen from Earth? Why?\
+--This will not be answered--
+
+25. Show with a simple diagram how the lower parts of a ship disappear first as it sails away from you on a spherical Earth. Use the same diagram to show why lookouts on old sailing ships could see farther from the masthead than from the deck. Would there be any advantage to posting lookouts on the mast if Earth were flat? (Note that these nautical arguments for a spherical Earth were quite familiar to Columbus and other mariners of his time.)\
+--This will not be answered--
+
 26. Parallaxes of stars were not observed by ancient astronomers. How can this fact be reconciled with the
 heliocentric hypothesis?
-27. Why do you think so many people still believe in astrology and spend money on it? What psychological
-needs does such a belief system satisfy?
+**27. Why do you think so many people still believe in astrology and spend money on it? What psychological needs does such a belief system satisfy?**\
+--This will not be answered--
+
 28. Consider three cosmological perspectives—the geocentric perspective, the heliocentric perspective, and
 the modern perspective—in which the Sun is a minor star on the outskirts of one galaxy among billions.
 Discuss some of the cultural and philosophical implications of each point of view.
