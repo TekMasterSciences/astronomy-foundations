@@ -128,7 +128,7 @@ Answer->\
 Hipparchus discovered precession by carefully measuring star positions and comparing them with much older observations. He found that the sky's pole had shifted.
 
 **18. Why did Ptolemy have to introduce multiple circles of motion for the planets instead of a single, simple circle to represent the planet’s motion around the Earth?**
-Answer-> \
+Answer-> 
 - A planet moving on a single circle around Earth would always move steadily in one direction across the sky. Real planets sometimes appear to stop, move backward (retrograde motion), and then move forward again. 
 - They also change in brightness, which suggests their distance from Earth changes. To reproduce this, Ptolemy put each planet on a small circle (an epicycle) whose center moved along a larger circle (a deferent) around Earth.
 
